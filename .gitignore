@@ -1,0 +1,59 @@
+```
+# Build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+htmlcov/
+coverage/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.eggs/
+*.egg-info/
+.nox/
+.pyre/
+.pytype/
+.ipynb_checkpoints/
+
+# Web specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Shell script related
+*.sh.bak
+*.bash_history
+*.zsh_history
+
+# Generated HTML files (from the change list pattern)
+atomy-pk/**/*.html
+```
